@@ -1,0 +1,35 @@
+Return-Path: <bounce-991@mailer-notify.example.net>
+Received: from mx2.corp-mail.example.com (198.51.100.24) by mail.corp.example.org with ESMTPS; Sat, 05 Dec 2026 07:10:15 +0000
+Received: from unknown-vps.example.net (203.0.113.77) by mx2.corp-mail.example.com with ESMTP; Sat, 05 Dec 2026 07:08:02 +0000
+Authentication-Results: mx2.corp-mail.example.com;
+ spf=softfail (domain of mailer-notify.example.net does not designate 203.0.113.77) smtp.mailfrom=bounce-991@mailer-notify.example.net;
+ dkim=none;
+ dmarc=fail (p=REJECT) header.from=secure-it.example.com
+From: "IT Helpdesk" <no-reply@secure-it.example.com>
+Reply-To: <support-desk@xn--micrsoft-login-xpb.example.net>
+To: <alex.rivera@corp.example.org>
+Subject: =?UTF-8?B?W1VSR0VOVF0gUGFzc3dvcmQgRXhwaXJlcyBpbiAyIEhvdXJz?=
+Date: Sat, 05 Dec 2026 07:08:00 +0000
+Message-ID: <991029.fake@unknown-vps.example.net>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="----=_Part_101"
+
+------=_Part_101
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+Your corporate password expires in 2 hours.=0A
+Verify now at https://portal.corp.example.org/reset
+
+------=_Part_101
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><body>
+<p>Dear Employee,</p>
+<p>Your session will be suspended unless you confirm your credentials.</p>
+<p><a href=3D"http://198.51.100.88/auth/login">https://portal.corp.example.org/reset</a></p>
+<p>Alternate mirror: <a href=3D"https://xn--micrsoft-login-xpb.example.net/sso">Company SSO</a></p>
+</body></html>
+
+------=_Part_101--

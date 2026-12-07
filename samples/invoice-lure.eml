@@ -1,0 +1,25 @@
+Return-Path: <billing@accounts-vendor.example.net>
+Received: from relay1.corp.example.org (192.0.2.10) by mail.corp.example.org with ESMTPS; Fri, 04 Dec 2026 16:45:10 +0000
+Authentication-Results: relay1.corp.example.org; spf=fail smtp.mailfrom=accounts-vendor.example.net; dkim=fail; dmarc=fail
+From: "Billing Department" <billing@trusted-supplier.example.com>
+To: <finance@corp.example.org>
+Subject: Overdue Invoice #8842 - Immediate Remittance Required
+Date: Fri, 04 Dec 2026 16:44:58 +0000
+Message-ID: <inv-8842@accounts-vendor.example.net>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Mix_202"
+
+------=_Mix_202
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 7bit
+
+Please review the attached overdue invoice #8842 and process payment today.
+
+------=_Mix_202
+Content-Type: application/octet-stream; name="invoice_8842.pdf.exe"
+Content-Disposition: attachment; filename="invoice_8842.pdf.exe"
+Content-Transfer-Encoding: base64
+
+VGVzdCBhdHRhY2htZW50IHBheWxvYWQgZm9yIFNIQS0yNTYgdmVyaWZpY2F0aW9u
+
+------=_Mix_202--

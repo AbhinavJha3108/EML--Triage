@@ -1,0 +1,27 @@
+Return-Path: <exec-notice@external-relay.example.net>
+Received: from mx1.corp.example.org (192.0.2.21) by mail.corp.example.org with ESMTPS; Sat, 05 Dec 2026 08:15:10 +0000
+Received: from external-relay.example.net (203.0.113.144) by mx1.corp.example.org with ESMTP; Sat, 05 Dec 2026 08:18:55 +0000
+Authentication-Results: mx1.corp.example.org; spf=fail smtp.mailfrom=external-relay.example.net; dkim=none; dmarc=fail
+From: "CEO Office <ceo@corp.example.org>" <urgent-wire@external-relay.example.net>
+Reply-To: <cfo-payments@external-relay.example.net>
+To: <payroll@corp.example.org>
+Subject: Confidential Q4 Wire Transfer Instructions
+Date: Sat, 05 Dec 2026 08:14:50 +0000
+Message-ID: <wire-994@external-relay.example.net>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Smuggle_303"
+
+------=_Smuggle_303
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 7bit
+
+Hi, I am in a board meeting. Please open the attached authorization form or review https://bit.ly/3demoLink (portal: https://corp.example.org@198.51.100.90/verify) before 3 PM.
+
+------=_Smuggle_303
+Content-Type: text/html; name="wire-authorization.html"
+Content-Disposition: attachment; filename="wire-authorization.html"
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHk+PGgxPlF1b3RlZCBBdXRob3JpemF0aW9uIEZvcm08L2gxPjwvYm9keT48L2h0bWw+
+
+------=_Smuggle_303--
